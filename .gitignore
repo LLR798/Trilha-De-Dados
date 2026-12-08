@@ -4,6 +4,7 @@
 ### Python ###
 # Byte-compiled / optimized / DLL files
 __pycache__/
+*.pyc
 *.py[cod]
 *$py.class
 
@@ -174,6 +175,15 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# segredos
+.env
+*.pem
+
+# dados
+dados/
+*.parquet
+*.csv
 
 # Ignora toda a pasta resources e seu conteúdo
 resources/
