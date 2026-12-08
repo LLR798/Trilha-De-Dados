@@ -1,3 +1,3 @@
 # Trilha de Dados
 
-Repositório para estudar e praticar conceitos de engenharia de dados.
+Repositório para estudar e praticar vários conceitos de engenharia de dados.
